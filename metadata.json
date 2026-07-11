@@ -1,0 +1,6 @@
+{
+  "name": "ORIANE - Plateforme d'Orientation Scolaire et Professionnelle",
+  "description": "Système d'Orientation et de Pilotage Hybride Intégré pour l'Éducation (DDESTFP Atlantique & National)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
